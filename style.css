@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* É importante permitir o overflow vertical quando o conteúdo for maior que a tela */
+    min-height: 100vh;
+    background-image: -webkit-image-set(url(./assets/c6c01eb1-1d36-4132-9507-b33fc0f23f22.jpg));
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+    /* Centraliza o conteúdo inicial na horizontal, mas permite que o restante flua */
+    display: flex;
+    flex-direction: column; /* Coloca os elementos em coluna (topo para baixo) */
+    align-items: center; 
+    padding: 20px 0; /* Adiciona algum espaço no topo e base da página */
+}
+
+/* --- Container da Barra de Busca --- */
+.conteiner {
+    background-color: rgb(215, 224, 192);
+    text-align: center;
+    width: 90%; /* Ajuste a largura para ser mais responsivo */
+    max-width: 450px; /* Limite a largura máxima */
+    padding: 15px;
+    border-radius: 15px;
+    opacity: .9; /* Um pouco mais visível */
+    margin-bottom: 20px; /* Espaço entre a busca e os resultados */
+}
+
+input {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-radius: 15px;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    outline: none;
+    margin-top: 15px;
+}
+
+/* --- Estilo Específico para o Input de Busca --- */
+#receitas {
+    /* Removido o width fixo, pois o 'input' já tem width: 100% dentro do .conteiner */
+    width: 100%;
+}
+
+h2 {
+    display: block;
+    font-weight: bold;
+    margin-top: 7px;
+    margin-bottom: 10px;
+}
+
+/* --- Container dos Resultados (#receita) --- */
+#receita {
+    width: 90%;
+    max-width: 800px; /* Define um limite de largura para os resultados */
+    display: flex;
+    flex-direction: column; /* Garante que os cards fiquem um abaixo do outro */
+    align-items: center;
+}
+
+
+/* --- Estilo para cada Card de Receita --- */
+.receita-card {
+    background-color: #fff; /* Fundo branco para destacar */
+    border: 1px solid #ccc;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    
+    /* CORREÇÃO CHAVE: Define a largura para o cartão */
+    width: 100%; 
+    max-width: 500px;
+    text-align: left; /* Alinha o texto dentro do card */
+}
+
+.receita-card h2 {
+    text-align: center;
+    color: #4a4a4a;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.receita-imagem {
+    width: 100%; /* Faz a imagem ocupar 100% do card */
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* Estiliza listas de ingredientes e instruções */
+.receita-card ul, .receita-card ol {
+    margin-left: 20px;
+    margin-bottom: 15px;
+    padding-left: 0;
+}
